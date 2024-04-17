@@ -6,7 +6,7 @@ from .checks import check_gdal_39
 
 
 class GISConfig(AppConfig):
-    default_auto_field = "django.db.models.AutoField"
+    default_auto_field = "django_mongodb_backend.fields.ObjectIdAutoField"
     name = "django.contrib.gis"
     verbose_name = _("GIS")
 
